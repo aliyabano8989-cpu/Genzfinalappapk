@@ -1,0 +1,10 @@
+{
+  "appId": "com.genzgame.arcade",
+  "appName": "GENZGAME",
+  "webDir": "dist",
+  "plugins": {
+    "AdMob": {
+      "requestTrackingAuthorization": true
+    }
+  }
+}

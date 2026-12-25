@@ -1,0 +1,6 @@
+{
+  "name": "AYNOGAME",
+  "description": "Sleek dark-mode arcade gaming platform featuring Hit Machar, Angry Shooter, Bridge Escape, Swing Rider, Rope Muncher, Hill Climb Chase, Surfer Inferno, Save Love, Memes Bubble 3D, Fight Karo, and Garam Andy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

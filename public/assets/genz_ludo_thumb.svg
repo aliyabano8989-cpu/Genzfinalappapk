@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E62C6"/>
+      <stop offset="100%" stop-color="#0A2B66"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="die" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="34" fill="url(#bg)"/>
+  <g opacity="0.12" fill="#FFFFFF">
+    <rect x="-18" y="34" width="66" height="66" rx="10" transform="rotate(-18 15 67)"/>
+    <rect x="192" y="18" width="58" height="58" rx="10" transform="rotate(20 221 47)"/>
+    <rect x="172" y="180" width="70" height="70" rx="10" transform="rotate(-14 207 215)"/>
+  </g>
+  <!-- Mini Ludo Board -->
+  <g transform="translate(52, 86)">
+    <rect width="152" height="122" rx="14" fill="#FFFFFF" stroke="url(#gold)" stroke-width="5"/>
+    <rect x="8" y="8" width="52" height="44" rx="6" fill="#DC2626"/>
+    <rect x="92" y="8" width="52" height="44" rx="6" fill="#16A34A"/>
+    <rect x="8" y="70" width="52" height="44" rx="6" fill="#2563EB"/>
+    <rect x="92" y="70" width="52" height="44" rx="6" fill="#EAB308"/>
+    <rect x="64" y="10" width="24" height="36" fill="#16A34A" opacity="0.9"/>
+    <rect x="64" y="76" width="24" height="36" fill="#2563EB" opacity="0.9"/>
+    <rect x="12" y="54" width="46" height="14" fill="#DC2626" opacity="0.9"/>
+    <rect x="94" y="54" width="46" height="14" fill="#EAB308" opacity="0.9"/>
+    <polygon points="76,61 60,46 92,46" fill="#16A34A"/>
+    <polygon points="76,61 60,76 92,76" fill="#2563EB"/>
+    <polygon points="76,61 60,46 60,76" fill="#DC2626"/>
+    <polygon points="76,61 92,46 92,76" fill="#EAB308"/>
+    <!-- Pawn Dots -->
+    <circle cx="24" cy="24" r="6" fill="#FFFFFF"/>
+    <circle cx="44" cy="24" r="6" fill="#FFFFFF"/>
+    <circle cx="108" cy="24" r="6" fill="#FFFFFF"/>
+    <circle cx="128" cy="24" r="6" fill="#FFFFFF"/>
+    <circle cx="24" cy="96" r="6" fill="#FFFFFF"/>
+    <circle cx="44" cy="96" r="6" fill="#FFFFFF"/>
+    <circle cx="108" cy="96" r="6" fill="#FFFFFF"/>
+    <circle cx="128" cy="96" r="6" fill="#FFFFFF"/>
+  </g>
+  <!-- Center 3D Die -->
+  <g transform="translate(102, 72) rotate(-14 26 26)">
+    <rect width="54" height="54" rx="12" fill="url(#die)" stroke="#334155" stroke-width="2.5"/>
+    <circle cx="15" cy="15" r="4.8" fill="#111827"/>
+    <circle cx="39" cy="15" r="4.8" fill="#111827"/>
+    <circle cx="27" cy="27" r="4.8" fill="#DC2626"/>
+    <circle cx="15" cy="39" r="4.8" fill="#111827"/>
+    <circle cx="39" cy="39" r="4.8" fill="#111827"/>
+  </g>
+  <!-- Golden Crown -->
+  <g transform="translate(34, 16) rotate(-12)">
+    <path d="M4 34 L0 8 L16 20 L26 2 L36 20 L52 8 L48 34 Z" fill="url(#gold)" stroke="#78350F" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="4" y="34" width="44" height="8" rx="3" fill="url(#gold)" stroke="#78350F" stroke-width="2"/>
+    <circle cx="16" cy="38" r="2.2" fill="#EF4444"/>
+    <circle cx="26" cy="38" r="2.4" fill="#3B82F6"/>
+    <circle cx="36" cy="38" r="2.2" fill="#10B981"/>
+  </g>
+  <!-- Glossy Pawns -->
+  <g>
+    <circle cx="40" cy="134" r="14" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2.5"/>
+    <ellipse cx="40" cy="164" rx="17" ry="20" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="216" cy="134" r="14" fill="#FACC15" stroke="#FFFFFF" stroke-width="2.5"/>
+    <ellipse cx="216" cy="164" rx="17" ry="20" fill="#CA8A04" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+  <!-- Title Banner -->
+  <g transform="translate(18, 198)">
+    <rect width="220" height="44" rx="12" fill="#0B224D" stroke="url(#gold)" stroke-width="3"/>
+    <text x="110" y="30" text-anchor="middle" font-family="Trebuchet MS, Arial, sans-serif" font-weight="900" font-size="25" letter-spacing="2" fill="url(#gold)">GENZ LUDO</text>
+  </g>
+</svg>
