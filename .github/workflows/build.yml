@@ -54,10 +54,8 @@ jobs:
           npx cap sync android
           sed -i 's/minSdkVersion = 22/minSdkVersion = 24/g; s/minSdkVersion 22/minSdkVersion 24/g' android/variables.gradle android/app/build.gradle 2>/dev/null || true
 
-      - name: Generate Keystore
-        run: |
-          keytool -genkey -v -keystore android/app/release.keystore -storepass genzgame123 -alias genzgamekey -keypass genzgame123 -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Murtuja Khan,O=GENZGAME,C=IN"
-
+      - name: Copy Existing Keystore
+       run: cp release.keystore android/app/release.keystore
       - name: Build Debug APK & Signed Release AAB
         working-directory: android
         run: |
