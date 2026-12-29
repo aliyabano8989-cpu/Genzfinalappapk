@@ -80,4 +80,10 @@ jobs:
         with:
           name: GENZGAME-KEYSTORE-BACKUP
           path: android/app/release.keystore
-          
+      - name: Export Upload Certificate
+        run: keytool -printcert -jarfile android/app/build/outputs/bundle/release/app-release.aab -rfc > upload_certificate.pem
+      - name: Upload Certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: UPLOAD-CERTIFICATE
+          path: upload_certificate.pem
