@@ -55,7 +55,7 @@ jobs:
           sed -i 's/minSdkVersion = 22/minSdkVersion = 24/g; s/minSdkVersion 22/minSdkVersion 24/g' android/variables.gradle android/app/build.gradle 2>/dev/null || true
 
       - name: Copy Existing Keystore
-       run: cp release.keystore android/app/release.keystore
+        run: cp release.keystore android/app/release.keystore
       - name: Build Debug APK & Signed Release AAB
         working-directory: android
         run: |
