@@ -52,6 +52,7 @@ jobs:
           fi
           sed -i 's|</style>|    <item name="android:windowBackground">#0B0F17</item>\n        <item name="android:windowSplashScreenBackground">#0B0F17</item>\n        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>\n    </style>|g' android/app/src/main/res/values/styles.xml || true
           npx cap sync android
+          sed -i 's/minSdkVersion = 22/minSdkVersion = 24/g; s/minSdkVersion 22/minSdkVersion 24/g' android/variables.gradle android/app/build.gradle 2>/dev/null || true
 
       - name: Generate Keystore
         run: |
