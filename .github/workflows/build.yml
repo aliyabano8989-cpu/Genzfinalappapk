@@ -54,6 +54,7 @@ jobs:
           npx cap sync android
           sed -i 's/minSdkVersion = 22/minSdkVersion = 24/g; s/minSdkVersion 22/minSdkVersion 24/g' android/variables.gradle android/app/build.gradle 2>/dev/null || true
           sed -i 's/targetSdkVersion = 34/targetSdkVersion = 36/g; s/targetSdkVersion 34/targetSdkVersion 36/g; s/compileSdkVersion = 34/compileSdkVersion = 36/g; s/compileSdkVersion 34/compileSdkVersion 36/g; s/compileSdk = 34/compileSdk = 36/g' android/variables.gradle android/app/build.gradle 2>/dev/null || true
+          sed -i 's/versionCode 1/versionCode 2/g; s/versionName "1.0"/versionName "1.1"/g' android/app/build.gradle 2>/dev/null || true
       - name: Copy Existing Keystore
         run: |
           if [ -f "release.keystore" ]; then cp release.keystore android/app/release.keystore; elif [ -f "GENZGAME-KEYSTORE-BACKUP.zip" ]; then unzip -o GENZGAME-KEYSTORE-BACKUP.zip -d android/app/; else find . -name "*.keystore" -exec cp {} android/app/release.keystore \;; fi
